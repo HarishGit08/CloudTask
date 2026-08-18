@@ -9,7 +9,7 @@ function App() {
   const [status, setStatus] = useState("pending");
   const [editingId, setEditingId] = useState(null);
 
-  const API_URL = "http://localhost:5000/api/tasks";
+  const API_URL = "http://15.252.96.86:5000/api/tasks";
 
   const getTasks = async () => {
     try {
